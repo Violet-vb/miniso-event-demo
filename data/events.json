@@ -1,0 +1,34 @@
+[
+  {
+    "id": "EVT-20260520-001",
+    "name": "周杰伦嘉年华演唱会·上海站",
+    "type": "concert",
+    "venue": "梅赛德斯-奔驰文化中心",
+    "start_date": "2026-05-20",
+    "end_date": "2026-05-22",
+    "expected_audience": 120000,
+    "status": "active",
+    "stage": "dispatch",
+    "created_at": "2026-04-27T08:00:00Z"
+  },
+  {
+    "id": "EVT-20260615-002",
+    "name": "上海梅雨季节备货周",
+    "type": "weather",
+    "start_date": "2026-06-15",
+    "end_date": "2026-06-21",
+    "status": "pending",
+    "stage": "signal",
+    "created_at": "2026-06-01T08:00:00Z"
+  },
+  {
+    "id": "EVT-20260625-003",
+    "name": "端午节假期营销",
+    "type": "holiday",
+    "start_date": "2026-06-25",
+    "end_date": "2026-06-27",
+    "status": "pending",
+    "stage": "signal",
+    "created_at": "2026-06-01T08:00:00Z"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "user_id": "liming",
+  "name": "李明",
+  "role": "region_manager",
+  "region": "华东区-上海",
+  "preferences": {
+    "digest_time": "08:00",
+    "alert_channels": ["feishu", "sms"],
+    "auto_approve_threshold": 50
+  },
+  "recent_tasks": [
+    {"id": "T001", "title": "审批520演唱会补货申请", "due": "2026-04-27", "priority": "high"},
+    {"id": "T002", "title": "查看梅雨季节备货方案", "due": "2026-06-10", "priority": "medium"},
+    {"id": "T003", "title": "季度门店巡店计划", "due": "2026-05-01", "priority": "low"}
+  ],
+  "context": {
+    "last_login": "2026-04-27T08:30:00Z",
+    "pending_approvals": 3,
+    "today_events": 1
+  }
+}

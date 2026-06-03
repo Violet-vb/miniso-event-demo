@@ -1,0 +1,13 @@
+{
+  "snapshot_time": "2026-04-27T08:00:00Z",
+  "data": [
+    {"store_id": "S001", "sku_id": "IP-ZJL-001", "qty": 120, "safety_stock": 50},
+    {"store_id": "S001", "sku_id": "IP-ZJL-002", "qty": 200, "safety_stock": 80},
+    {"store_id": "S002", "sku_id": "IP-ZJL-001", "qty": 80, "safety_stock": 40},
+    {"store_id": "S002", "sku_id": "IP-ZJL-003", "qty": 150, "safety_stock": 60},
+    {"store_id": "S003", "sku_id": "IP-ZJL-001", "qty": 60, "safety_stock": 30},
+    {"store_id": "S015", "sku_id": "IP-ZJL-001", "qty": 20, "safety_stock": 25},
+    {"store_id": "S015", "sku_id": "TRV-001", "qty": 45, "safety_stock": 30},
+    {"store_id": "S017", "sku_id": "IP-ZJL-002", "qty": 35, "safety_stock": 40}
+  ]
+}

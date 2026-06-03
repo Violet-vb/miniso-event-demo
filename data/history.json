@@ -1,0 +1,28 @@
+[
+  {
+    "id": "CASE-2024-001",
+    "event_name": "林俊杰上海演唱会",
+    "venue": "梅赛德斯-奔驰文化中心",
+    "audience": 100000,
+    "date": "2024-08-15",
+    "result": {
+      "sales_lift": 2.6,
+      "stockout_rate": 0.12,
+      "key_actions": ["入口堆头", "应援周边捆绑"]
+    },
+    "similarity": 0.82
+  },
+  {
+    "id": "CASE-2025-001",
+    "event_name": "五月天北京演唱会",
+    "venue": "工人体育场",
+    "audience": 120000,
+    "date": "2025-06-01",
+    "result": {
+      "sales_lift": 3.1,
+      "stockout_rate": 0.08,
+      "key_actions": ["枢纽店连带", "前置T-5备货"]
+    },
+    "similarity": 0.78
+  }
+]

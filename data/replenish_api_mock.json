@@ -1,0 +1,18 @@
+{
+  "endpoint": "https://oms.miniso.com/api/v1/replenish",
+  "auth_type": "hmac-sha256",
+  "callback_url": "https://mira-demo.example.com/api/replenish/callback",
+  "mock_responses": {
+    "success": {
+      "order_id": "R2026052000123",
+      "status": "ordered",
+      "estimated_delivery": "2026-05-20T14:00:00Z",
+      "message": "补货单已创建，预计今日14:00送达"
+    },
+    "pending": {
+      "order_id": "R2026052000124",
+      "status": "pending_approval",
+      "message": "等待督导审批"
+    }
+  }
+}

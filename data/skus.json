@@ -1,0 +1,22 @@
+[
+  {"id": "IP-ZJL-001", "name": "周杰伦应援棒", "category": "应援周边", "price": 59.9, "cost": 25.0},
+  {"id": "IP-ZJL-002", "name": "嘉年华限定手幅", "category": "应援周边", "price": 19.9, "cost": 8.0},
+  {"id": "IP-ZJL-003", "name": "应援发光手环", "category": "应援周边", "price": 29.9, "cost": 12.0},
+  {"id": "IP-ZJL-004", "name": "演唱会纪念徽章", "category": "应援周边", "price": 39.9, "cost": 15.0},
+  {"id": "IP-ZJL-005", "name": "粉丝应援头箍", "category": "应援周边", "price": 24.9, "cost": 10.0},
+  {"id": "IP-ZJL-006", "name": "限定帆布包", "category": "应援周边", "price": 49.9, "cost": 20.0},
+  {"id": "IP-ZJL-007", "name": "明星同款墨镜", "category": "应援周边", "price": 89.9, "cost": 35.0},
+  {"id": "TRV-001", "name": "迷你便携充电宝", "category": "出行必备", "price": 79.9, "cost": 32.0},
+  {"id": "TRV-002", "name": "一次性雨衣", "category": "出行必备", "price": 9.9, "cost": 3.5},
+  {"id": "TRV-003", "name": "便携小风扇", "category": "出行必备", "price": 29.9, "cost": 12.0},
+  {"id": "TRV-004", "name": "防晒喷雾", "category": "出行必备", "price": 39.9, "cost": 16.0},
+  {"id": "TRV-005", "name": "湿巾便携装", "category": "出行必备", "price": 5.9, "cost": 2.0},
+  {"id": "TRV-006", "name": "创可贴组合", "category": "出行必备", "price": 12.9, "cost": 5.0},
+  {"id": "TRV-007", "name": "便携纸巾", "category": "出行必备", "price": 3.9, "cost": 1.5},
+  {"id": "TRV-008", "name": "矿泉水", "category": "出行必备", "price": 3.0, "cost": 1.2},
+  {"id": "TRV-009", "name": "能量棒", "category": "出行必备", "price": 8.9, "cost": 3.5},
+  {"id": "TRV-010", "name": "手机挂绳", "category": "出行必备", "price": 15.9, "cost": 6.0},
+  {"id": "IP-OTHER-001", "name": "三丽鸥联名挂件", "category": "IP联名", "price": 35.9, "cost": 14.0},
+  {"id": "IP-OTHER-002", "name": "迪士尼联名水杯", "category": "IP联名", "price": 49.9, "cost": 20.0},
+  {"id": "IP-OTHER-003", "name": "漫威联名钥匙扣", "category": "IP联名", "price": 29.9, "cost": 12.0}
+]

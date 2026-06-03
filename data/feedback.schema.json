@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Feedback Schema",
+  "type": "object",
+  "required": ["feedback_id", "event_id", "user_id", "user_role", "feedback_type", "submitted_at", "adoption_status"],
+  "properties": {
+    "feedback_id": { "type": "string", "pattern": "^FB-[0-9]{8}-[0-9]{3}$" },
+    "event_id": { "type": "string" },
+    "user_id": { "type": "string" },
+    "user_role": { "type": "string", "enum": ["region_manager", "store_manager", "supervisor", "hq_staff"] },
+    "feedback_type": { "type": "string", "enum": ["manager_review", "store_feedback"] },
+    "submitted_at": { "type": "string", "format": "date-time" },
+    "ratings": {
+      "type": "object",
+      "properties": {
+        "overall": { "type": "number", "minimum": 1, "maximum": 5 },
+        "strategy_accuracy": { "type": "number", "minimum": 1, "maximum": 5 },
+        "grouping_rationality": { "type": "number", "minimum": 1, "maximum": 5 },
+        "dispatch_efficiency": { "type": "number", "minimum": 1, "maximum": 5 },
+        "monitor_timeliness": { "type": "number", "minimum": 1, "maximum": 5 }
+      }
+    },
+    "threshold_adjustments": {
+      "type": "object",
+      "properties": {
+        "auto_dispatch_max_qty": { "type": "integer" },
+        "stockout_alert_threshold": { "type": "number" }
+      }
+    },
+    "adoption_status": { "type": "string", "enum": ["adopted", "partial", "rejected", "pending"] },
+    "created_at": { "type": "string", "format": "date-time" }
+  }
+}

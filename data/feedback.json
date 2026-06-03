@@ -1,0 +1,38 @@
+[
+  {
+    "feedback_id": "FB-20240415-001",
+    "event_id": "EVT-20240415-001",
+    "user_id": "liming",
+    "user_role": "region_manager",
+    "feedback_type": "manager_review",
+    "submitted_at": "2024-04-18T10:30:00Z",
+    "ratings": {
+      "overall": 4.2,
+      "strategy_accuracy": 4.0,
+      "grouping_rationality": 4.5,
+      "dispatch_efficiency": 4.0,
+      "monitor_timeliness": 4.5
+    },
+    "threshold_adjustments": {
+      "auto_dispatch_max_qty": 100,
+      "stockout_alert_threshold": 0.15
+    },
+    "adoption_status": "adopted",
+    "created_at": "2024-04-18T10:30:00Z"
+  },
+  {
+    "feedback_id": "FB-20240415-002",
+    "event_id": "EVT-20240415-001",
+    "user_id": "zhangweigang",
+    "user_role": "store_manager",
+    "feedback_type": "store_feedback",
+    "submitted_at": "2024-04-18T14:20:00Z",
+    "ratings": {
+      "overall": 5,
+      "most_useful": "AI补货建议",
+      "least_reasonable": "分组档位"
+    },
+    "adoption_status": "adopted",
+    "created_at": "2024-04-18T14:20:00Z"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "REQ-001",
+    "title": "支持自定义分组阈值",
+    "source": "manager_feedback",
+    "status": "pending",
+    "priority": "high",
+    "created_at": "2026-04-15T10:00:00Z"
+  },
+  {
+    "id": "REQ-002",
+    "title": "增加门店自动补货白名单",
+    "source": "store_feedback",
+    "status": "in_review",
+    "priority": "medium",
+    "created_at": "2026-04-10T14:30:00Z"
+  }
+]
